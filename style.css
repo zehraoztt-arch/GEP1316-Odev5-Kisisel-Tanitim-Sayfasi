@@ -1,0 +1,106 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Georgia, sans-serif;
+  background-color: #faf7f2;
+  color: #40352e;
+  line-height: 1.8;
+}
+
+header {
+  background-color: #4b362b;
+  color: white;
+  text-align: center;
+  padding: 35px 20px;
+}
+
+h1 {
+  font-size: 32px;
+  margin: 0;
+}
+
+h2 {
+  color: #705747;
+}
+
+main {
+  max-width: 1000px;
+  margin: 20px auto;
+  padding: 20px;
+}
+
+section {
+  background-color: white;
+  padding: 25px;
+  margin-bottom: 20px;
+  border-radius: 16px;
+}
+
+.cards {
+  display: flex;
+  gap: 15px;
+}
+
+.card {
+  flex: 1;
+  background-color: #eee5d9;
+  padding: 20px;
+  border-radius: 8px;
+}
+
+a {
+  color: #604536;
+  font-weight: bold;
+}
+
+img {
+  width: 100%;
+  max-width: 500px;
+  border-radius: 8px;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+input, textarea {
+  padding: 12px;
+  border: 1px solid #9b8a7d;
+  border-radius: 5px;
+  font: inherit;
+}
+
+button {
+  background-color: #705747;
+  color: white;
+  padding: 12px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+footer {
+  background-color: #705747;
+  color: white;
+  text-align: center;
+  padding: 20px;
+}
+
+@media (max-width: 600px) {
+  .cards {
+    flex-direction: column;
+  }
+
+  main {
+    padding: 10px;
+  }
+
+  h1 {
+    font-size: 26px;
+  }
+}
